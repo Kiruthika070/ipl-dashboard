@@ -1,0 +1,121 @@
+Ground,Ball,Over,Batter,Bowler,Bowling Hand,Type,Bowling Side,Speed,Run,Dismissed,Pitching Length,Pitching Line
+"ACA Stadium, Guwahati",0.1,1,phil salt,jofra archer,Right Arm,Pacer,Over,142.8,0,1,Short,Outside Leg
+"ACA Stadium, Guwahati",0.2,1,devdutt padikkal,jofra archer,Right Arm,Pacer,Over,142.3,0,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,1,devdutt padikkal,jofra archer,Right Arm,Pacer,Over,143.1,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.4,1,devdutt padikkal,jofra archer,Right Arm,Pacer,Over,139.1,4,0,Short,Wide Outside Off
+"ACA Stadium, Guwahati",0.5,1,devdutt padikkal,jofra archer,Right Arm,Pacer,Over,143,1,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.6,1,virat kohli,jofra archer,Right Arm,Pacer,Over,144.4,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.1,2,devdutt padikkal,nandre burger,Left Arm,Pacer,Over,144.1,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.2,2,devdutt padikkal,nandre burger,Left Arm,Pacer,Over,146.4,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,2,virat kohli,nandre burger,Left Arm,Pacer,Over,144.7,0,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.4,2,virat kohli,nandre burger,Left Arm,Pacer,Over,137.8,4,0,Good Length,On the stumps
+"ACA Stadium, Guwahati",0.5,2,virat kohli,nandre burger,Left Arm,Pacer,Over,144.2,0,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.6,2,virat kohli,nandre burger,Left Arm,Pacer,Over,141.9,1,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.1,3,virat kohli,jofra archer,Right Arm,Pacer,Over,141.5,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.2,3,virat kohli,jofra archer,Right Arm,Pacer,Over,145,0,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,3,virat kohli,jofra archer,Right Arm,Pacer,Over,140.8,4,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.4,3,virat kohli,jofra archer,Right Arm,Pacer,Over,142.3,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.5,3,virat kohli,jofra archer,Right Arm,Pacer,Over,143.6,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.6,3,devdutt padikkal,jofra archer,Right Arm,Pacer,Around,139.5,0,1,Short,Outside Leg
+"ACA Stadium, Guwahati",0.1,4,virat kohli,sandeep sharma,Right Arm,Pacer,Over,122,1,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.2,4,rajat patidar,sandeep sharma,Right Arm,Pacer,Over,123.7,0,0,Good Length,On the stumps
+"ACA Stadium, Guwahati",0.3,4,rajat patidar,sandeep sharma,Right Arm,Pacer,Over,121,0,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.4,4,rajat patidar,sandeep sharma,Right Arm,Pacer,Over,121,1,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.5,4,virat kohli,sandeep sharma,Right Arm,Pacer,Over,122.4,4,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.6,4,virat kohli,sandeep sharma,Right Arm,Pacer,Over,122.3,4,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.1,5,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,101.2,0,0,Fuller,Outside Leg
+"ACA Stadium, Guwahati",0.2,5,virat kohli,ravi bishnoi ,Right Arm,Spinner,Over,104.1,0,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.3,5,virat kohli,ravi bishnoi ,Right Arm,Spinner,Over,104.5,1,0,Good Length,Outside Leg
+"ACA Stadium, Guwahati",0.4,5,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,103.8,1,0,Good Length,On the stumps
+"ACA Stadium, Guwahati",0.5,5,virat kohli,ravi bishnoi ,Right Arm,Spinner,Over,95.8,0,1,Fuller,On the stumps
+"ACA Stadium, Guwahati",0.6,5,krunal pandya,ravi bishnoi ,Right Arm,Spinner,Over,95.9,0,0,Good Length,On the stumps
+"ACA Stadium, Guwahati",0.1,6,rajat patidar,nandre burger,Left Arm,Pacer,Over,142.4,1,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.2,6,krunal pandya,nandre burger,Left Arm,Pacer,Over,143,0,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,6,krunal pandya,nandre burger,Left Arm,Pacer,Over,138.3,0,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.4,6,krunal pandya,nandre burger,Left Arm,Pacer,Over,141.4,0,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.5,6,krunal pandya,nandre burger,Left Arm,Pacer,Over,140.5,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.6,6,rajat patidar,nandre burger,Left Arm,Pacer,Over,138.5,1,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.1,7,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,104.2,1,0,Good Length,On the stumps
+"ACA Stadium, Guwahati",0.2,7,krunal pandya,ravi bishnoi ,Right Arm,Spinner,Over,93.7,0,1,Fuller,Outside Off
+"ACA Stadium, Guwahati",0.3,7,jitesh sharma,ravi bishnoi ,Right Arm,Spinner,Over,95,0,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.4,7,jitesh sharma,ravi bishnoi ,Right Arm,Spinner,Over,103.9,1,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.5,7,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,103,1,0,Good Length,On the stumps
+"ACA Stadium, Guwahati",0.6,7,jitesh sharma,ravi bishnoi ,Right Arm,Spinner,Over,93.1,1,0,Fuller,Outside Leg
+"ACA Stadium, Guwahati",0.1,8,jitesh sharma,ravindra jadeja,Left Arm,Spinner,Around,89.3,1,0,Fuller,Outside Leg
+"ACA Stadium, Guwahati",0.2,8,rajat patidar,ravindra jadeja,Left Arm,Spinner,Around,91.7,4,0,Good Length,On the stumps
+"ACA Stadium, Guwahati",0.3,8,rajat patidar,ravindra jadeja,Left Arm,Spinner,Around,86.6,1,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.4,8,JItesh sharma,ravindra jadeja,Left Arm,Spinner,Around,89,0,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.5,8,JItesh sharma,ravindra jadeja,Left Arm,Spinner,Around,89.6,1,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.6,8,rajat patidar,ravindra jadeja,Left Arm,Spinner,Around,93.4,1,0,Good Length,On the stumps
+"ACA Stadium, Guwahati",0.1,9,rajat patidar,brijesh sharma,Right Arm,Pacer,Over,114.2,1,0,Fuller,Outside Off
+"ACA Stadium, Guwahati",0.2,9,JItesh sharma,brijesh sharma,Right Arm,Pacer,Over,132.9,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,9,rajat patidar,brijesh sharma,Right Arm,Pacer,Over,120.3,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.4,9,JItesh sharma,brijesh sharma,Right Arm,Pacer,Over,134.1,0,1,Short,On the stumps
+"ACA Stadium, Guwahati",0.5,9,tim david,brijesh sharma,Right Arm,Pacer,Over,139.7,2,0,Fuller,On the stumps
+"ACA Stadium, Guwahati",0.6,9,tim david,brijesh sharma,Right Arm,Pacer,Over,139.3,4,0,Fuller,Outside Leg
+"ACA Stadium, Guwahati",0.1,10,rajat patidar,jofra archer,Right Arm,Pacer,Over,145.1,1,0,Fuller,Outside Off
+"ACA Stadium, Guwahati",0.2,10,tim david,jofra archer,Right Arm,Pacer,Over,141.1,1,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.3,10,rajat patidar,jofra archer,Right Arm,Pacer,Over,144.2,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.4,10,tim david,jofra archer,Right Arm,Pacer,Over,139.5,0,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.5,10,tim david,jofra archer,Right Arm,Pacer,Over,141.1,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.6,10,tim david,jofra archer,Right Arm,Pacer,Over,140.9,0,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.1,11,rajat patidar,brijesh sharma,Right Arm,Pacer,Over,137.9,1,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.2,11,tim david,brijesh sharma,Right Arm,Pacer,Over,119.9,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,11,rajat patidar,brijesh sharma,Right Arm,Pacer,Over,122.7,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.4,11,tim david,brijesh sharma,Right Arm,Pacer,Over,138.4,1,0,Good Length,Outside Leg
+"ACA Stadium, Guwahati",0.5,11,rajat patidar,brijesh sharma,Right Arm,Pacer,Over,138.3,0,0,Good Length,Outside Leg
+"ACA Stadium, Guwahati",0.6,11,tim david,brijesh sharma,Right Arm,Pacer,Over,106.7,0,1,Short,Outside Off
+"ACA Stadium, Guwahati",0.1,12,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,100.9,0,0,Good Length,Outside Leg
+"ACA Stadium, Guwahati",0.2,12,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,101.7,1,0,Fuller,On the stumps
+"ACA Stadium, Guwahati",0.3,12,romario shepherd,ravi bishnoi ,Right Arm,Spinner,Over,93.8,6,0,Fuller,On the stumps
+"ACA Stadium, Guwahati",0.4,12,romario shepherd,ravi bishnoi ,Right Arm,Spinner,Over,103.8,1,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.5,12,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,103.6,1,0,Good Length,Outside Leg
+"ACA Stadium, Guwahati",0.6,12,romario shepherd,ravi bishnoi ,Right Arm,Spinner,Over,103,1,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.1,13,romario shepherd,brijesh sharma,Right Arm,Pacer,Over,130.3,1,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.2,13,rajat patidar,brijesh sharma,Right Arm,Pacer,Over,117.5,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,13,rajat patidar,brijesh sharma,Right Arm,Pacer,Over,120.1,1,0,Good Length,Outside Leg
+"ACA Stadium, Guwahati",0.4,13,romario shepherd,brijesh sharma,Right Arm,Pacer,Over,133.5,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.5,13,romario shepherd,brijesh sharma,Right Arm,Pacer,Over,104.2,4,0,Fuller,Outside Leg
+"ACA Stadium, Guwahati",0.6,13,romario shepherd,brijesh sharma,Right Arm,Pacer,Over,116.5,1,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.1,14,romario shepherd,ravindra jadeja,Left Arm,Spinner,Around,88.4,2,0,Fuller,Outside Leg
+"ACA Stadium, Guwahati",0.2,14,romario shepherd,ravindra jadeja,Left Arm,Spinner,Around,93.2,1,0,Fuller,Outside Leg
+"ACA Stadium, Guwahati",0.3,14,rajat patidar,ravindra jadeja,Left Arm,Spinner,Around,96.2,1,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.4,14,romario shepherd,ravindra jadeja,Left Arm,Spinner,Around,92.3,1,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.5,14,rajat patidar,ravindra jadeja,Left Arm,Spinner,Around,95.4,1,0,Fuller,On the stumps
+"ACA Stadium, Guwahati",0.6,14,romario shepherd,ravindra jadeja,Left Arm,Spinner,Around,93.4,0,1,Good Length,Outside Leg
+"ACA Stadium, Guwahati",0.1,15,rajat patidar,nandre burger,Left Arm,Pacer,Around,136.4,1,0,Short,Outside Leg
+"ACA Stadium, Guwahati",0.2,15,venkatesh iyer,nandre burger,Left Arm,Pacer,Over,134.2,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,15,rajat patidar,nandre burger,Left Arm,Pacer,Around,140,6,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.4,15,rajat patidar,nandre burger,Left Arm,Pacer,Around,138.6,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.5,15,rajat patidar,nandre burger,Left Arm,Pacer,Around,137.1,6,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.6,15,rajat patidar,nandre burger,Left Arm,Pacer,Around,121.1,0,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.1,16,venkatesh iyer,sandeep sharma,Right Arm,Pacer,Over,119.6,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.2,16,rajat patidar,sandeep sharma,Right Arm,Pacer,Over,108.5,4,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.3,16,rajat patidar,sandeep sharma,Right Arm,Pacer,Over,121.7,2,0,Fuller,On the stumps
+"ACA Stadium, Guwahati",0.4,16,rajat patidar,sandeep sharma,Right Arm,Pacer,Over,118.8,0,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.5,16,rajat patidar,sandeep sharma,Right Arm,Pacer,Over,119.8,4,0,Yorker,Outside Off
+"ACA Stadium, Guwahati",0.6,16,rajat patidar,sandeep sharma,Right Arm,Pacer,Over,108.8,0,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.1,17,venkatesh iyer,ravi bishnoi ,Right Arm,Spinner,Over,92.5,1,0,Short,Wide Outside Off
+"ACA Stadium, Guwahati",0.2,17,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,105.3,6,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.3,17,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,91.7,6,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.4,17,rajat patidar,ravi bishnoi ,Right Arm,Spinner,Over,103.4,1,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.5,17,venkatesh iyer,ravi bishnoi ,Right Arm,Spinner,Over,93.1,0,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.6,17,venkatesh iyer,ravi bishnoi ,Right Arm,Spinner,Over,93.1,2,0,Fuller,Wide Outside Off
+"ACA Stadium, Guwahati",0.1,18,rajat patidar,sandeep sharma,Right Arm,Pacer,Over,125.1,0,1,Fuller,Outside Leg
+"ACA Stadium, Guwahati",0.2,18,bhuvneshwar kumar,sandeep sharma,Right Arm,Pacer,Over,121.3,1,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.3,18,venkatesh iyer,sandeep sharma,Right Arm,Pacer,Over,121.7,1,0,Good Length,Outside Off
+"ACA Stadium, Guwahati",0.4,18,bhuvneshwar kumar,sandeep sharma,Right Arm,Pacer,Over,122.5,0,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.5,18,bhuvneshwar kumar,sandeep sharma,Right Arm,Pacer,Over,117.5,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.6,18,venkatesh iyer,sandeep sharma,Right Arm,Pacer,Over,119.8,1,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.1,19,venkatesh iyer,brijesh sharma,Right Arm,Pacer,Over,135.6,1,0,Fuller,On the stumps
+"ACA Stadium, Guwahati",0.2,19,bhuvneshwar kumar,brijesh sharma,Right Arm,Pacer,Over,120.9,0,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,19,bhuvneshwar kumar,brijesh sharma,Right Arm,Pacer,Over,125.1,4,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.4,19,bhuvneshwar kumar,brijesh sharma,Right Arm,Pacer,Over,133.2,1,0,Short,On the stumps
+"ACA Stadium, Guwahati",0.5,19,venkatesh iyer,brijesh sharma,Right Arm,Pacer,Over,119.9,1,0,Short,Wide Outside Off
+"ACA Stadium, Guwahati",0.6,19,bhuvneshwar kumar,brijesh sharma,Right Arm,Pacer,Over,137.4,2,0,Full Toss,Outside Leg
+"ACA Stadium, Guwahati",0.1,20,venkatesh iyer,sandeep sharma,Right Arm,Pacer,Over,122.2,4,0,Short,Wide Outside Off
+"ACA Stadium, Guwahati",0.2,20,venkatesh iyer,sandeep sharma,Right Arm,Pacer,Over,121.4,6,0,Short,Outside Off
+"ACA Stadium, Guwahati",0.3,20,venkatesh iyer,sandeep sharma,Right Arm,Pacer,Around,122.8,0,0,Yorker,Wide Outside Off
+"ACA Stadium, Guwahati",0.4,20,venkatesh iyer,sandeep sharma,Right Arm,Pacer,Around,117,2,0,Short,Wide Outside Off
+"ACA Stadium, Guwahati",0.5,20,venkatesh iyer,sandeep sharma,Right Arm,Pacer,Around,114.8,2,0,Short,Wide Outside Off
+"ACA Stadium, Guwahati",0.6,20,venkatesh iyer,sandeep sharma,Right Arm,Pacer,Around,110.5,6,0,Good Length,Wide Outside Off
